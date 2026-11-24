@@ -240,7 +240,7 @@ Actions tab) builds and publishes, via GitHub Releases:
 The packaging sources live under `packaging/` (icons, the Inno Setup
 script, the macOS `.app`/DMG bundling script) and `flatpak/` (the Flatpak
 manifest and AppStream metadata). Android is not built here — see
-`docs/ROADMAP.md` for why and what it would take.
+the AgenticHub central roadmap for why and what it would take.
 
 ## Known issues
 
@@ -254,6 +254,6 @@ manifest and AppStream metadata). Android is not built here — see
   everywhere regardless of gesture support. Two-finger trackpad scrolling
   to pan works on Linux — it arrives as an ordinary high-resolution
   scroll-wheel event tagged `MouseWheelUnit::Point`, not a special gesture.
-- See [`docs/ROADMAP.md`](docs/ROADMAP.md) for what's next, or
+- See AgenticHub/projects/working/ROADMAP.md for what's next, or
   [`docs/RELEASES.md`](docs/RELEASES.md) for a changelog of everything
   already shipped.
