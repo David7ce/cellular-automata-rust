@@ -254,6 +254,6 @@ the AgenticHub central roadmap for why and what it would take.
   everywhere regardless of gesture support. Two-finger trackpad scrolling
   to pan works on Linux — it arrives as an ordinary high-resolution
   scroll-wheel event tagged `MouseWheelUnit::Point`, not a special gesture.
-- See AgenticHub/projects/working/ROADMAP.md for what's next, or
+- See AgenticHub/workspace-panel/working/ROADMAP.md for what's next, or
   [`docs/RELEASES.md`](docs/RELEASES.md) for a changelog of everything
   already shipped.
